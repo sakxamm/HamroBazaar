@@ -1,0 +1,71 @@
+Create a complete developer blueprint for ‘HamroBazaar’, a Nepali-focused mobile marketplace app for buying, selling, and bartering goods locally. The app should support Nepali and English languages, run on Android and iOS, and be optimized for low-end devices. Include the following details:
+
+1. Frontend Components:
+
+Home feed with category filters, search bar, and featured listings
+
+Item listing page with photos, description, price, location, and barter option
+
+User profile with ratings, reviews, and listing history
+
+In-app chat with real-time messaging, typing indicators, and notifications
+
+Listing creation/edit screen with image upload and category selection
+
+Notifications panel for messages, new items, and promotions
+
+Admin dashboard screens for monitoring users, listings, and reports
+
+2. Backend Architecture:
+
+Cloud-based infrastructure (Firebase or AWS)
+
+Database schema for users, listings, messages, ratings, and transactions
+
+RESTful APIs or GraphQL endpoints for listing CRUD, user management, chat, search, and notifications
+
+Real-time messaging architecture (Firebase Realtime DB / WebSocket / Socket.io)
+
+Media storage for images/videos with CDN integration
+
+3. Security & Safety:
+
+User authentication (email/phone + OTP)
+
+Role-based access (user, admin)
+
+Fraud reporting, content moderation, and data privacy guidelines
+
+4. Monetization & Business Logic:
+
+Featured listings and promotions
+
+Ad placement module for local businesses
+
+Premium subscription features for power users
+
+Optional transaction commissions on digital payments
+
+Analytics module for user engagement, active listings, and revenue
+
+5. MVP & Implementation Roadmap:
+
+Phase 1: Core marketplace (listing, search, chat, rating)
+
+Phase 2: Featured listings, push notifications, map-based search
+
+Phase 3: Premium subscriptions, digital payments, local delivery integration
+
+Phase 4: Scalability improvements, analytics, additional languages
+
+6. User Flow & UX:
+
+Onboarding and login
+
+Listing creation → Search → Chat → Trade completion
+
+Notification and alerts handling
+
+Admin monitoring and reporting workflows
+
+Output detailed frontend component hierarchy, backend data models, APIs with request/response formats, and phased roadmap tailored for Nepal, focusing on simplicity, performance, and mass adoption.
