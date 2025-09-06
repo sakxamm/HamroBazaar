@@ -137,7 +137,10 @@ def show_main_app():
     with st.sidebar:
         st.markdown(f"### {get_translation('welcome', st.session_state.language)}")
         user_info = db_manager.get_user_by_id(st.session_state.user_id)
-        st.write(f"👤 {user_info['name']}")
+        if user_info:
+            st.write(f"👤 {user_info['name']}")
+        else:
+            st.write("👤 User")
         
         # Navigation menu
         pages = {
@@ -327,6 +330,8 @@ def show_create_listing():
     if edit_mode:
         st.header(get_translation("edit_listing", st.session_state.language))
         listing = db_manager.get_listing_by_id(st.session_state.edit_listing_id)
+        if not listing:
+            listing = {}
     else:
         st.header(get_translation("create_listing", st.session_state.language))
         listing = {}
@@ -494,6 +499,10 @@ def show_profile():
     st.header(get_translation("profile", st.session_state.language))
     
     user_info = db_manager.get_user_by_id(st.session_state.user_id)
+    
+    if not user_info:
+        st.error("User information not found")
+        return
     
     with st.form("profile_form"):
         name = st.text_input(
